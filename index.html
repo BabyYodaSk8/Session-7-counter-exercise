@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro-Tracker Bien-être</title>
+</head>
+<body>
+
+<section aria-labelledby="tracker-title">
+  <h1 id="tracker-title">Micro-Tracker</h1>
+
+  <article>
+    <h2>Soleil</h2>
+    <p>Minutes : <strong id="sun-value">0</strong></p>
+    <button id="btn-sun">Ajouter 1 min</button>
+  </article>
+
+  <article>
+    <h2>Eau</h2>
+    <p>Verres : <strong id="water-value">0</strong></p>
+    <button id="btn-water">Ajouter 1 verre</button>
+  </article>
+
+  <article>
+    <h2>Pause</h2>
+    <p>Moments : <strong id="break-value">0</strong></p>
+    <button id="btn-break">Ajouter 1 pause</button>
+  </article>
+
+  <hr> <p>Total : <strong id="total-value">0</strong></p>
+  <p id="goal-message" role="status" aria-live="polite"></p>
+
+  <button id="btn-reset">Réinitialiser tout</button>
+</section>
+
+<script src="counter.js"></script>
+</body>
+</html>
